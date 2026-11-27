@@ -19,4 +19,6 @@ Swift 项目分别使用 `import SudGIP` 和 `import SudGIPWrapper`。Objective-
 - iOS 真机支持 `arm64`。
 - iOS 模拟器支持 `x86_64`。在 Apple 芯片 Mac 上使用支持 Rosetta 的 Xcode 模拟器运行环境。
 
-此包使用 `SudGIP-iOS-1.6.10.1457-pro.zip`。Wrapper 源码来自 [SudMGPWrapper 1.6.6](https://github.com/SudTechnology/SudMGPWrapper/tree/1.6.6)。
+此包使用 `SudGIP-iOS-1.6.10.1457-pro.zip`。Wrapper 源码通过 Git 子模块固定到 [SudMGPWrapper 1.6.6](https://github.com/SudTechnology/SudMGPWrapper/tree/1.6.6)。
+
+若要克隆仓库进行本地开发，请用 `git clone --recurse-submodules https://github.com/SudTechnology/sud-mgp-ios-pro.git`。已有克隆可在仓库根目录执行 `git submodule update --init --recursive`。

@@ -1,0 +1,3 @@
+[submodule "SudMGPWrapper"]
+	path = Vendor/SudMGPWrapper
+	url = https://github.com/SudTechnology/SudMGPWrapper.git

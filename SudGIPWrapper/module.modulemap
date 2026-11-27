@@ -1,5 +1,0 @@
-module SudGIPWrapper {
-    umbrella header "SudGIPWrapper.h"
-    export *
-    module * { export * }
-}

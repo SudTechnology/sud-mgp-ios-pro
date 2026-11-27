@@ -19,4 +19,6 @@ The standard and Pro editions share the `SudGIP` module name. Select one edition
 - iOS devices support `arm64`.
 - The iOS Simulator supports `x86_64`. On Apple silicon, use an Xcode simulator runtime that supports Rosetta.
 
-This package uses `SudGIP-iOS-1.6.10.1457-pro.zip`. The wrapper source comes from [SudMGPWrapper 1.6.6](https://github.com/SudTechnology/SudMGPWrapper/tree/1.6.6).
+This package uses `SudGIP-iOS-1.6.10.1457-pro.zip`. The wrapper source is pinned to [SudMGPWrapper 1.6.6](https://github.com/SudTechnology/SudMGPWrapper/tree/1.6.6) as a Git submodule.
+
+For local development, use `git clone --recurse-submodules https://github.com/SudTechnology/sud-mgp-ios-pro.git`. In an existing clone, run `git submodule update --init --recursive` from the repository root.

@@ -23,7 +23,7 @@ let package = Package(
                 "SudGIP",
                 .product(name: "MJExtension", package: "MJExtension")
             ],
-            path: "SudGIPWrapper",
+            path: "Vendor/SudMGPWrapper/SudGIPWrapper",
             exclude: ["LICENSE"],
             publicHeadersPath: ".",
             cSettings: [
