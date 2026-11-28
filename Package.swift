@@ -5,8 +5,8 @@ let package = Package(
     name: "SudGIPPro",
     platforms: [.iOS("11.0")],
     products: [
-        .library(name: "SudGIPPro", targets: ["SudGIP"]),
-        .library(name: "SudGIPWrapperPro", targets: ["SudGIPWrapper"])
+        .library(name: "SudGIP-pro", targets: ["SudGIP"]),
+        .library(name: "SudGIPWrapper-pro", targets: ["SudGIPWrapper"])
     ],
     dependencies: [
         .package(url: "https://github.com/CoderMJLee/MJExtension.git", .upToNextMinor(from: "3.4.1"))

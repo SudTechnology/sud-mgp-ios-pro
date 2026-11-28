@@ -2,13 +2,13 @@
 
 # SudGIP Pro
 
-Swift Package Manager 提供 `SudGIPPro` 和 `SudGIPWrapperPro`，支持 iOS 11.0 及以上。
+Swift Package Manager 提供 `SudGIP-pro` 和 `SudGIPWrapper-pro`，支持 iOS 11.0 及以上。
 
 ## Xcode 接入
 
 1. 选择 **File > Add Package Dependencies…**，输入 `https://github.com/SudTechnology/sud-mgp-ios-pro.git`。
 2. 将 **Dependency Rule** 设为 **Exact Version**，输入 `1.6.10`。
-3. 只使用 SDK 时，把 `SudGIPPro` 加到 App target。需要 Wrapper 时，选择 `SudGIPWrapperPro`，它会自动引入 Pro SDK 和 `MJExtension`。
+3. 只使用 SDK 时，把 `SudGIP-pro` 加到 App target。需要 Wrapper 时，选择 `SudGIPWrapper-pro`，它会自动引入 Pro SDK 和 `MJExtension`。
 
 Swift 项目分别使用 `import SudGIP` 和 `import SudGIPWrapper`。Objective-C 项目分别使用 `@import SudGIP;` 和 `@import SudGIPWrapper;`。
 

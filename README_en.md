@@ -2,13 +2,13 @@
 
 # SudGIP Pro
 
-This Swift package provides `SudGIPPro` and `SudGIPWrapperPro` for iOS 11.0 or later.
+This Swift package provides `SudGIP-pro` and `SudGIPWrapper-pro` for iOS 11.0 or later.
 
 ## Add the package in Xcode
 
 1. Choose **File > Add Package Dependencies…** and enter `https://github.com/SudTechnology/sud-mgp-ios-pro.git`.
 2. Set **Dependency Rule** to **Exact Version** and enter `1.6.10`.
-3. Add `SudGIPPro` to your app target to use the SDK directly. Choose `SudGIPWrapperPro` if you use the wrapper. It includes the Pro SDK and `MJExtension`.
+3. Add `SudGIP-pro` to your app target to use the SDK directly. Choose `SudGIPWrapper-pro` if you use the wrapper. It includes the Pro SDK and `MJExtension`.
 
 In Swift, use `import SudGIP` for the SDK and `import SudGIPWrapper` for the wrapper. In Objective-C, use `@import SudGIP;` and `@import SudGIPWrapper;`.
 
